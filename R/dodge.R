@@ -1,4 +1,4 @@
-#' Dodge objects on next to one another.
+#' Dodge objects next to one another.
 #'
 #' Currently only implemented for rects.
 #'

@@ -46,7 +46,7 @@ geometry_jitter.geom_path <- function(geom,
   y_jitter <- jitter(geom, y)
 
   geom$x_ <- Map(`+`, geom$x_, x_jitter)
-  geom$y_ <- Map(`+`, geom$y_, x_jitter)
+  geom$y_ <- Map(`+`, geom$y_, y_jitter)
 
   geom
 }

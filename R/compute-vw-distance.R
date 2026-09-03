@@ -10,14 +10,14 @@
 #' See \url{http://bost.ocks.org/mike/simplify/} for more details.
 #'
 #' Note that this function does not do any simplification - it just adds an
-#' additional column the measures the area of the triangle at each point (where
+#' additional column that measures the area of the triangle at each point (where
 #' the point is the middle point of the triangle). Filtering on this column will
 #' perform simplification.
 #'
 #' @param data A data frame like object.
 #' @param x_var,y_var Formulas specifying either variable names or expressions
 #'   to use as x and y positions.
-#' @seealso \code{\link{geometry_simplify}()} for an function that works on a
+#' @seealso \code{\link{geometry_simplify}()} for a function that works on a
 #'   geometry and does simplification given tolerance or percentage of points to
 #'   keep.
 #' @return A data frame with columns: \item{x_,y_}{Position}

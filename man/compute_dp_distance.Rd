@@ -27,7 +27,7 @@ more details.
 }
 \details{
 Note that this function does not do any simplification - it just adds an
-additional column the measures the distaince between each point and it
+additional column that measures the distance between each point and its
 subline. Filtering on this column will perform simplification.
 }
 \examples{
@@ -39,7 +39,7 @@ df <- data.frame(x, y)
 compute_dp_distance(df, ~x, ~y)
 }
 \seealso{
-\code{\link{geometry_simplify}()} for an function that works on
+\code{\link{geometry_simplify}()} for a function that works on
   a geometry and does simplification given tolerance or percentage of
   points to keep.
 }

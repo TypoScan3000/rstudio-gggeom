@@ -27,7 +27,7 @@ all the points are removed except the two endpoints.
 See \url{http://bost.ocks.org/mike/simplify/} for more details.
 
 Note that this function does not do any simplification - it just adds an
-additional column the measures the area of the triangle at each point (where
+additional column that measures the area of the triangle at each point (where
 the point is the middle point of the triangle). Filtering on this column will
 perform simplification.
 }
@@ -37,7 +37,7 @@ df <- data.frame(x = c(1,2,3,4,5), y = c(1,1.2,3.8,3.3,5))
 # compute_vw_distance(df, ~x, ~y)
 }
 \seealso{
-\code{\link{geometry_simplify}()} for an function that works on a
+\code{\link{geometry_simplify}()} for a function that works on a
   geometry and does simplification given tolerance or percentage of points to
   keep.
 }

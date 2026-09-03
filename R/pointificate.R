@@ -1,4 +1,4 @@
-#' Convert complex geometries in to points, paths and polygons.
+#' Convert complex geometries into points, paths and polygons.
 #'
 #' @inheritParams geometry_flip
 #' @param ... Additional arguments passed on to methods.

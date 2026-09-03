@@ -9,7 +9,7 @@ geometry_reflect(geom, dir = c("x", "y"))
 \item{geom}{A geometry data frame.}
 
 \item{dir}{Direction in which to reflect. One of "x" and "y". (Specifying "x"
-will flip the x values about the y axis.}
+will flip the x values about the y axis.)}
 }
 \description{
 Reflect positions around an axis.

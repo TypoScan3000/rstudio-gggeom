@@ -47,7 +47,7 @@ geometry_transform.geom_arc <- geometry_transform.geom_point
 #' @export
 geometry_transform.geom_path <- function(geom, m, x = 0, y = 0) {
   trans <- Map(
-    function(x1, y1) transform(x1, y1, m, x_center = x, y_center = 0),
+    function(x1, y1) transform(x1, y1, m, x_center = x, y_center = y),
     geom$x_,
     geom$y_
   )

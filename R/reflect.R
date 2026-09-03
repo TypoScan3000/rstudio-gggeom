@@ -2,7 +2,7 @@
 #'
 #' @inheritParams geometry_flip
 #' @param dir Direction in which to reflect. One of "x" and "y". (Specifying "x"
-#'   will flip the x values about the y axis.
+#'   will flip the x values about the y axis.)
 #' @export
 #' @examples
 #' scatter_ex %>% plot()
